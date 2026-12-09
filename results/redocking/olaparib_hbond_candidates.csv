@@ -1,0 +1,5 @@
+Protein_Residue,Protein_Atom,Ligand_Atom,Ligand_Element,Distance_A
+TYR896,N,0,O,2.849
+SER904,OG,10,O,2.899
+GLY863,O,8,N,3.002
+GLY863,N,10,O,3.038

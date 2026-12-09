@@ -1,0 +1,5 @@
+Residue,Protein_Atom,Ligand_Atom,Distance_A,DHA_Angle_deg,Status
+TYR896,N,0,2.849,150.5,Geometrically plausible
+SER904,OG,10,2.899,61.2,Not established
+GLY863,O,8,3.002,157.0,Geometrically plausible
+GLY863,N,10,3.038,148.5,Geometrically plausible
